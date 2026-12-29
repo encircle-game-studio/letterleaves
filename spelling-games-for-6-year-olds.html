@@ -103,7 +103,6 @@ section[id], h2[id] { scroll-margin-top: 120px; }
 @media (hover: hover) and (pointer: fine) {
   .site-head nav a:hover { color: var(--ink); background: var(--sunk); }
   .card:hover { box-shadow: var(--lift), 0 20px 40px -20px rgba(17, 18, 22, .25); transform: translateY(-2px); }
-  .art:hover > img { transform: scale(1.02); }
   .shelf a:hover img { transform: translateY(-2px); }
   .stores a:hover { transform: translateY(-1px); }
   .support-links a:hover { background: var(--sunk); }
@@ -162,22 +161,10 @@ h1.logo img { width: min(100%, 460px); height: auto; }
 .shelf img { width: 104px; height: 104px; border-radius: 22.5%; box-shadow: var(--lift); transition: transform 200ms var(--ease-out); }
 .cards { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 20px; }
 .card { margin: 0; background: var(--surface); border-radius: var(--r3); overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--lift); }
-.art { position: relative; display: block; overflow: hidden; background: #121316; }
-.art img { display: block; width: 100%; height: auto; transition: transform 300ms var(--ease-out); }
-.card .art { aspect-ratio: 1024 / 538; }
-.card .art > img { height: 100%; object-fit: cover; }
-.peek { position: absolute; inset: 0; display: flex; justify-content: center; align-items: center; gap: 10px; padding: 14px;
-  background: #121316; opacity: 0; transition: opacity 200ms ease; pointer-events: none; }
-.peek img { height: 100%; width: auto; border-radius: 8px; transform: translateY(8px); transition: transform 250ms var(--ease-out); }
-.peek.wide img { height: auto; width: 48%; }
-@media (hover: hover) and (pointer: fine) {
-  .art:hover .peek { opacity: 1; }
-  .art:hover .peek img { transform: none; }
-}
-.art:focus-visible .peek { opacity: 1; }
-.art:focus-visible .peek img { transform: none; }
-.info { display: grid; grid-template-columns: 52px 1fr; gap: 16px; padding: 22px 22px 18px; flex: 1; }
-.info .icon { width: 52px; height: 52px; border-radius: 22.5%; display: block; box-shadow: var(--ring); }
+.art { display: flex; align-items: center; justify-content: center; height: 140px; padding: 28px 22px 4px; }
+.art picture { display: contents; }
+.art img { display: block; width: auto; height: auto; max-width: 100%; max-height: 100%; }
+.info { padding: 18px 22px; flex: 1; }
 .info h3 { font-size: 1.375rem; letter-spacing: -.02em; font-weight: 680; margin: 2px 0 6px; }
 .info h3 a { color: var(--ink); text-decoration: none; }
 .info p { margin: 0 0 4px; color: var(--ink-2); font-size: .9688rem; line-height: 1.55; }
@@ -260,8 +247,7 @@ th { background: var(--sunk); font-weight: 600; }
 @media (max-width: 560px) {
   .features { grid-template-columns: 1fr; }
   .gallery img { height: 420px; }
-  .info { grid-template-columns: 44px 1fr; padding: 18px; }
-  .info .icon { width: 44px; height: 44px; }
+  .info { padding: 18px; }
   .shelf img { width: 84px; height: 84px; }
 }
 .video { aspect-ratio: 16 / 9; max-width: 720px; }
@@ -275,7 +261,7 @@ th { background: var(--sunk); font-weight: 600; }
 <meta property="og:description" content="A spelling and phonics game for children aged 5 to 7: three-letter CVC words, sh, ch and th, and blends, with pictures and a spoken voice. Plays offline.">
 <meta property="og:url" content="https://encirclegamestudio.com/letterleaves/spelling-games-for-6-year-olds.html">
 <meta name="twitter:card" content="summary_large_image">
-<meta property="og:image" content="https://encirclegamestudio.com/letterleaves/share.jpg?v=4">
+<meta property="og:image" content="https://encirclegamestudio.com/letterleaves/share.jpg?v=5">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
